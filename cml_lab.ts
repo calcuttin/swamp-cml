@@ -3,7 +3,7 @@
  * CML REST API: inventory sync, lab lifecycle, topology import, and
  * per-node/per-link resource fan-out.
  */
-import { z } from "npm:zod@4";
+import { z } from "npm:zod@4.6.7";
 import {
   type CmlAuthArgs,
   type CmlLabSnapshot,
